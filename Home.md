@@ -16,3 +16,6 @@ cd ~/gaps/dockerfiles
 ./build.sh eop1
 ![Eop1 started](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-05%2015-42-55.png)
 ![Eop1 Success](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-05%2016-06-57.png)
+
+./qemu-build-vm-images.sh -a amd64 -d focal -k focal -s 20G -o /IMAGES
+![QEMU First Image Success](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-05%2017-09-16.png)
