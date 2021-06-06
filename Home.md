@@ -25,3 +25,5 @@ cd ~/gaps/dockerfiles
 cd ~/gaps/build/apps/examples/example1
 code .
 <click VSCode prompts to reload in container. If it does not, please install Remote Containers Extension by Microsoft and VS Code will pop up the reopen container message.>
+
+![Error at 9d step](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-05%2017-39-45.png)
