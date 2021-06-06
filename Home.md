@@ -1,4 +1,6 @@
-Updates for June 1-7
+[All the images indicate the success message that you should receive after every command. If you don't get it in the same fashion, please scroll above and check for error indication or missing package : command not found].
+
+Updates for June 1-5 : 
 
 1. Server issues were taken care of. After rebooting the server, system preferences changed to suspended, which I configured to never. This means that the server would not go suspended from now on. [RESOLVED]
 2. Installation on dedos started. Using the gaps docs for installation. 
@@ -25,6 +27,8 @@ cd ~/gaps/dockerfiles <br>
 cd ~/gaps/build/apps/examples/example1  <br>
 code . <br>
 <click VSCode prompts to reload in container. If it does not, please install Remote Containers Extension by Microsoft and VS Code will pop up the reopen container message.>
+
+Updates for June 6 :
 
 If you encounter this error : <br>
 ![Error at 9d step](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-05%2017-39-45.png)
