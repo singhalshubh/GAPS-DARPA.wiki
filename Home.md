@@ -92,3 +92,5 @@ PID TTY      STAT   TIME COMMAND<br>
      53 ?        S      0:00 nc -4 -k -l 10.2.1.1 12346<br>
      54 ?        Rs     0:00 ps ax
 
+<h3> ls inside orange enclave </h3>
+![Orange Enclave ls](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-06%2017-57-55.png)
