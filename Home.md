@@ -40,6 +40,8 @@ Follow the steps below :
 3. On the terminal do xhost + (This will show the access control message)
 
 Proceed with 9d, 9e and 9f to get
+You will also get an image illustrating the orange and purple nodes, which you can look it on closer zoom.
+![Image pdf](https://github.com/singhalshubh/GAPS-DARPA/blob/master/output.pdf)
 ![EMU with steps ready](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-06%2017-38-00.png)
 
 If you get this error in between, either you have changed DISPLAY in closure_env.sh or you have not worked with xhost properly. Configure it in the right way again by following the steps mentioned above.
@@ -92,3 +94,9 @@ PID TTY      STAT   TIME COMMAND<br>
 
 <h3> ls inside orange enclave </h3>
 ![Orange Enclave ls](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-06%2017-57-55.png)
+
+
+<h2>But if, I run ./apps/example1 on both,</h2><br>
+**I get the expected output**!
+![All numbers printed](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-06%2018-38-59.png)
+
