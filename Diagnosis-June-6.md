@@ -1,3 +1,4 @@
+Error being found : Saket's demo shows on orange enclave to run ./apps/orange, but it shows file not found. <br>
 Diagnosis : 
 
 <h3>ps aux for all nodes : n1...n9 :</h3> 
