@@ -41,13 +41,13 @@ Follow the steps below :
 
 Proceed with 9d, 9e and 9f to get
 You will also get an image illustrating the orange and purple nodes, which you can look it on closer zoom.
-![Image pdf](https://github.com/singhalshubh/GAPS-DARPA/blob/master/output.pdf)
+[IMAGE](https://github.com/singhalshubh/GAPS-DARPA/blob/master/output.pdf)
 ![EMU with steps ready](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-06%2017-38-00.png)
 
 If you get this error in between, either you have changed DISPLAY in closure_env.sh or you have not worked with xhost properly. Configure it in the right way again by following the steps mentioned above.
 ![Error with CORE start](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-06%2016-28-34.png)
 
-Error being found : Saket's demo shows on orange enclave to run ./apps/orange, but it shows file not found.
+Error being found : Saket's demo shows on orange enclave to run ./apps/orange, but it shows file not found. <br>
 Diagnosis : 
 
 <h3>ps aux for all nodes : n1...n9 :</h3> 
@@ -90,13 +90,5 @@ PID TTY      STAT   TIME COMMAND<br>
       1 ?        S      0:00 /usr/local/bin/vnoded -v -c /tmp/pycore.37979/orange-purple-xd-gw -l /tmp/pycore.37979/orange-purple-xd-gw.log -p /tmp/pycore.37979/orange-purple-xd-gw.pid -C /tmp/pycore.37979/orange-purple-xd-gw.conf<br>
      52 ?        S      0:00 nc -4 -k -l 10.1.2.1 12345<br>
      53 ?        S      0:00 nc -4 -k -l 10.2.1.1 12346<br>
-     54 ?        Rs     0:00 ps ax<br>
-
-<h3> ls inside orange enclave </h3>
-![Orange Enclave ls](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-06%2017-57-55.png)
-
-
-<h2>But if, I run ./apps/example1 on both,</h2><br>
-**I get the expected output**!
-![All numbers printed](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-06%2018-38-59.png)
+     54 ?        Rs     0:00 ps ax
 
