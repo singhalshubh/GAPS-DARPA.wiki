@@ -48,3 +48,7 @@ If you get this error in between, either you have changed DISPLAY in closure_env
 ![Error with CORE start](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-06%2016-28-34.png)
 
 Error being found : Saket's demo shows on orange enclave to run ./apps/orange, but it shows file not found. <br>
+
+But if, I run ./apps/example1 on both,
+I get the expected output!
+![All numbers printed](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-06%2018-38-59.png)
