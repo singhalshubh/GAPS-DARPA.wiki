@@ -2,8 +2,8 @@
 
 <h2>Updates for June 1-5: </h2>  
 
-1. Server issues were taken care of. After rebooting the server, system preferences changed to suspended, which I configured to never. This means that the server would not go suspended from now on. [RESOLVED]
-2. Installation on dedos started. Using the gaps docs for installation. 
+1. Server issues were taken care of. After rebooting the server, system preferences (in OS, Open settings > System Preferences) changed to suspended, which I configured to never. This means that the server would not go suspended from now on. [RESOLVED]
+2. Installation on dedos14 started. Using the gaps docs for installation. 
    https://gaps-closure.github.io/container_deployment.html
 
 mkdir ~/gaps <br>
