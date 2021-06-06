@@ -4,12 +4,12 @@ Updates for June 1-7
 2. Installation on dedos started. Using the gaps docs for installation. 
    https://gaps-closure.github.io/container_deployment.html
 
-mkdir ~/gaps
-cd ~/gaps
-git clone https://github.com/gaps-closure/dockerfiles
-sudo chmod 666 /var/run/docker.sock
-cd ~/gaps/dockerfiles
-./build.sh closure 
+mkdir ~/gaps <br>
+cd ~/gaps <br>
+git clone https://github.com/gaps-closure/dockerfiles <br>
+sudo chmod 666 /var/run/docker.sock <br>
+cd ~/gaps/dockerfiles <br>
+./build.sh closure <br>
 ![Closure Success](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-05%2015-42-45.png)
 ./build.sh eop1dev
 ![Eop1dev Success](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-05%2015-42-50.png)
@@ -22,8 +22,21 @@ cd ~/gaps/dockerfiles
 ./qemu-build-vm-images.sh -a amd64 -d focal -k focal -s 20G -o /IMAGES -u
 ![QEMU Second Image Success](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-05%2017-20-17.png)
 
-cd ~/gaps/build/apps/examples/example1
-code .
+cd ~/gaps/build/apps/examples/example1  <br>
+code . <br>
 <click VSCode prompts to reload in container. If it does not, please install Remote Containers Extension by Microsoft and VS Code will pop up the reopen container message.>
 
+If you encounter this error : <br>
 ![Error at 9d step](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-05%2017-39-45.png)
+Follow the steps below : 
+1. Go to the VS code inside the dev Container : CLOSURE and type on the terminal xhost.
+2. If xhost is missing, follow : 
+    a. sudo apt-get install xorg --> Choose 31 (English US)and 1(EN US Keyboard Layout) <br>
+    b. sudo apt-get install openbox
+3. On the terminal do xhost + (This will show the access control message)
+
+Proceed with 9d, 9e and 9f to get
+![EMU with steps ready](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-06%2017-38-00.png)
+
+If you get this error in between, either you have changed DISPLAY in closure_env.sh or you have not worked with xhost properly. Configure it in the right way again by following the steps mentioned above.
+![Error with CORE start](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-06%2016-28-34.png)
