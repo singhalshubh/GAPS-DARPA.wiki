@@ -1,3 +1,4 @@
+[CLOSED]
 Error being found : Saket's demo shows on orange enclave to run ./apps/orange, but it shows file not found. <br>
 Diagnosis : 
 
@@ -49,3 +50,5 @@ PID TTY      STAT   TIME COMMAND<br>
 <h2> But if, I run ./apps/example1 on both,</h2>
 **I get the expected output!** <br>
 ![All numbers printed](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-06%2018-38-59.png)
+
+SOLVED : This is the new change reflected by Mike and we have to run ./apps/example 1 on both to see the expected output.
