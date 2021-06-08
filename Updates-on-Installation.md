@@ -59,3 +59,5 @@ I get the expected output.
 ![Output on enclaves](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-08%2019-41-34.png) <br>
 ![Success Install](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-08%2019-41-41.png)
 
+RPCGenerator_ss.py and cle_schema were the two dependencies which had to be in opt/closure first.
+
