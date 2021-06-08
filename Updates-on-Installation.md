@@ -53,9 +53,9 @@ But if, I run ./apps/example1 on both,
 I get the expected output.
 ![All numbers printed](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-06%2018-38-59.png)
 
-<h3> June 8 </h3>
+### June 8
 1. Installed the same on dedos14 and works the same as expected.<br>
-2. Because Saket's demo was not a part of closure container, which had /opt/closure, there were two options of either running it on dedos14 or replacing examples/example1 with reliable_rpc_examples/example1 of Saket's branch(reliable_rpc) <br>. Running on dedos14 and my machine both gives this output : [ALL STEPS RUN WITHOUT ANY ERRORS FROM 1..9f] <br>
- ![Output on enclaves](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-08%2019-41-34.png)
+2. Because Saket's demo was not a part of closure container, which had /opt/closure, there were two options of either running it on dedos14 or replacing examples/example1 with reliable_rpc_examples/example1 of Saket's branch(reliable_rpc). <br> Running on dedos14 and my machine both gives this output : [ALL STEPS RUN WITHOUT ANY ERRORS FROM 1..9f] <br>
+![Output on enclaves](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-08%2019-41-34.png) <br>
 ![Success Install](https://github.com/singhalshubh/GAPS-DARPA/blob/master/Screenshot%20from%202021-06-08%2019-41-41.png)
 
