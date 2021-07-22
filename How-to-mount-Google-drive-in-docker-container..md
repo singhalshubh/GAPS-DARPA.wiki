@@ -9,5 +9,5 @@ and sign in. <br>
 
 **Copying the files/folder** <br>
 
-Now, finally make the tar by using the command, tar -czvf filename.tar.gz /path/to/dir1 <br>
+Now, finally make the tar by using the command, sudo tar -czvf filename.tar.gz /path/to/dir1 <br>
 And copy it in google drive!
