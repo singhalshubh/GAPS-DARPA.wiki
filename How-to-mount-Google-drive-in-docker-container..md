@@ -1,0 +1,13 @@
+**Installation Steps** <br>
+1. sudo apt-get install software-properties-common <br>
+2. sudo add-apt-repository ppa:alessandro-strada/ppa <br>
+3. sudo apt-get update <br>
+4. sudo apt-get install google-drive-ocamlfuse <br>
+5. mkdir ~/google-drive <br>
+6. google-drive-ocamlfuse ~/google-drive, <br>
+and sign in. <br>
+
+**Copying the files/folder** <br>
+
+Now, finally make the tar by using the command, tar -czvf filename.tar.gz /path/to/dir1 <br>
+And copy it in google drive!
