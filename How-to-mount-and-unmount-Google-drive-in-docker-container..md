@@ -13,8 +13,8 @@ Now, finally make the tar by using the command, sudo tar -czvf filename.tar.gz /
 And copy it in google drive!
 
 <br>
-Error : ls: cannot access 'google-drive': Transport endpoint is not connected
-UNMOUNT : <br> 
+**Error :** ls: cannot access 'google-drive': Transport endpoint is not connected<br>
+**UnMount :** <br> 
 1. cd ~<br>
 2. fusermount -u google-drive<br>
 3. rm -rf google-drive<br>
