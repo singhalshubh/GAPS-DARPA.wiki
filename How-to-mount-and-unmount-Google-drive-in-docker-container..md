@@ -17,4 +17,4 @@ Error : ls: cannot access 'google-drive': Transport endpoint is not connected<br
 1. cd ~<br>
 2. fusermount -u google-drive<br>
 3. rm -rf google-drive<br>
-4. Install again.
+4. Install again - If you have signed in one of the devices, you don't need authentication token again!
